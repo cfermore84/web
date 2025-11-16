@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "parentId": null,
+    "name": "Cámaras",
+    "description": "Cámaras"
+  },
+  {
+    "id": 2,
+    "parentId": 1,
+    "name": "Cámaras de Fotos",
+    "description": "Cámaras de Fotos"
+  },
+  {
+    "id": 3,
+    "parentId": 1,
+    "name": "Cámaras de Video",
+    "description": "Cámaras de Video"
+  },
+  {
+    "id": 4,
+    "parentId": null,
+    "name": "Iluminación",
+    "description": "Todo tipo de accesorios de iluminación"
+  },
+  {
+    "id": 5,
+    "parentId": 4,
+    "name": "Focos",
+    "description": "Focos direccionales, omnidireccionales, etc."
+  },
+  {
+    "id": 6,
+    "parentId": 4,
+    "name": "Difusores",
+    "description": "Difusores para focos"
+  }
+]

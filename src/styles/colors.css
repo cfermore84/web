@@ -1,0 +1,165 @@
+:root {
+    /* Photo&Film4You theme */
+    --color-primary: #1e88e5;
+    --color-primary-light: #64b5f6;
+    --color-primary-dark: #1565c0;
+
+    --color-secondary: #fbc02d;
+    --color-secondary-light: #fff176;
+    --color-secondary-dark: #f57f17;
+
+    /* Neutral Colors */
+    --color-surface: #fafafa;
+    --color-surface-alt: #f5f5f5;
+    --color-surface-dark: #eeeeee;
+
+    --color-text: #212121;
+    --color-text-secondary: #424242;
+    --color-text-muted: #757575;
+    --color-text-light: #9e9e9e;
+
+    /* Text colors for colored backgrounds */
+    --color-text-on-primary: #ffffff;
+    --color-text-on-secondary: #212121;
+    --color-text-on-success: #ffffff;
+    --color-text-on-warning: #212121;
+    --color-text-on-error: #ffffff;
+    --color-text-on-info: #ffffff;
+
+    /* UI Colors */
+    --color-border: #e0e0e0;
+    --color-border-light: #f0f0f0;
+    --color-border-dark: #bdbdbd;
+
+    /* State Colors */
+    --color-success: #4caf50;
+    --color-success-light: #81c784;
+    --color-success-dark: #388e3c;
+
+
+    --color-warning: #ff9800;
+    --color-warning-light: #ffb74d;
+    --color-warning-dark: #f57c00;
+    --color-error: #f44336;
+    --color-error-light: #e57373;
+    --color-error-dark: #d32f2f;
+
+    --color-info: #2196f3;
+    --color-info-light: #64b5f6;
+    --color-info-dark: #1976d2;
+
+    /* Equipment Category Colors (for future use) */
+    --color-camera: #ff6b35;
+    --color-audio: #6a4c93;
+    --color-lighting: #ffd23f;
+    --color-grip: #06ffa5;
+    --color-lens: #4ecdc4;
+
+    /* Shadow Colors */
+    --shadow-light: rgba(0, 0, 0, 0.1);
+    --shadow-medium: rgba(0, 0, 0, 0.15);
+    --shadow-dark: rgba(0, 0, 0, 0.25);
+
+    /* Overlay Colors */
+    --overlay-light: rgba(255, 255, 255, 0.9);
+    --overlay-dark: rgba(0, 0, 0, 0.5);
+    --overlay-primary: rgba(30, 136, 229, 0.1);
+    --overlay-secondary: rgba(251, 192, 45, 0.1);
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-primary: #2196f3;
+        --color-primary-light: #64b5f6;
+        --color-primary-dark: #1976d2;
+
+        --color-secondary: #fdd835;
+        --color-secondary-light: #fff176;
+        --color-secondary-dark: #f57f17;
+
+        /* Neutral Colors */
+        --color-surface: #121212;
+        --color-surface-alt: #1e1e1e;
+        --color-surface-dark: #2d2d2d;
+
+        --color-text: #ffffff;
+        --color-text-secondary: #e0e0e0;
+        --color-text-muted: #bdbdbd;
+        --color-text-light: #9e9e9e;
+
+        /* Text colors for colored backgrounds */
+        --color-text-on-primary: #ffffff;
+        --color-text-on-secondary: #212121;
+        --color-text-on-success: #ffffff;
+        --color-text-on-warning: #212121;
+        --color-text-on-error: #ffffff;
+        --color-text-on-info: #ffffff;
+
+        /* UI Colors */
+        --color-border: #333333;
+        --color-border-light: #2d2d2d;
+        --color-border-dark: #424242;
+
+        /* State Colors */
+        --color-success: #66bb6a;
+        --color-success-light: #81c784;
+        --color-success-dark: #4caf50;
+
+        --color-warning: #ffa726;
+        --color-warning-light: #ffb74d;
+        --color-warning-dark: #ff9800;
+
+        --color-error: #ef5350;
+        --color-error-light: #e57373;
+        --color-error-dark: #f44336;
+
+        --color-info: #42a5f5;
+        --color-info-light: #64b5f6;
+        --color-info-dark: #2196f3;
+
+        /* Equipment Category Colors */
+        --color-camera: #ff8a65;
+        --color-audio: #9575cd;
+        --color-lighting: #fff59d;
+        --color-grip: #4db6ac;
+        --color-lens: #80cbc4;
+
+        /* Shadow Colors */
+        --shadow-light: rgba(0, 0, 0, 0.4);
+        --shadow-medium: rgba(0, 0, 0, 0.6);
+        --shadow-dark: rgba(0, 0, 0, 0.8);
+
+        /* Overlay Colors */
+        --overlay-light: rgba(255, 255, 255, 0.1);
+        --overlay-dark: rgba(0, 0, 0, 0.7);
+        --overlay-primary: rgba(33, 150, 243, 0.15);
+        --overlay-secondary: rgba(253, 216, 53, 0.15);
+    }
+}
+
+/* Color utility classes */
+.text-primary { color: var(--color-primary) !important; }
+.text-secondary { color: var(--color-secondary) !important; }
+.text-success { color: var(--color-success) !important; }
+.text-warning { color: var(--color-warning) !important; }
+.text-error { color: var(--color-error) !important; }
+.text-info { color: var(--color-info) !important; }
+.text-muted { color: var(--color-text-muted) !important; }
+
+/* Text on colored backgrounds utility classes */
+.text-on-primary { color: var(--color-text-on-primary) !important; }
+.text-on-secondary { color: var(--color-text-on-secondary) !important; }
+.text-on-success { color: var(--color-text-on-success) !important; }
+.text-on-warning { color: var(--color-text-on-warning) !important; }
+.text-on-error { color: var(--color-text-on-error) !important; }
+.text-on-info { color: var(--color-text-on-info) !important; }
+
+.bg-primary { background-color: var(--color-primary) !important; }
+.bg-secondary { background-color: var(--color-secondary) !important; }
+.bg-success { background-color: var(--color-success) !important; }
+.bg-warning { background-color: var(--color-warning) !important; }
+.bg-error { background-color: var(--color-error) !important; }
+.bg-info { background-color: var(--color-info) !important; }
+.bg-surface { background-color: var(--color-surface) !important; }
+.bg-surface-alt { background-color: var(--color-surface-alt) !important; }
